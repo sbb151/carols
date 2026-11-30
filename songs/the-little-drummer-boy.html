@@ -2,18 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Little Drummer Boy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#103a30">
+    <title>The Little Drummer Boy · Troop 380 Songbook</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/songbook.js" defer></script>
 </head>
-<body>
-    <header>
-        <a href="../index.html" class="back-link">← Back to Song List</a>
-        <h2>The Little Drummer Boy</h2>
-    </header>
-
-    <main>
-        <div class="lyrics">
+<body class="reader">
+    <a class="skip-link" href="#lyrics">Skip to lyrics</a>
+    <nav class="reader-bar" aria-label="Songbook controls">
+        <div class="bar-inner">
+            <a class="back-link" href="../index.html#songs"><span aria-hidden="true">←</span> Song list</a>
+            <button class="type-toggle" type="button" aria-pressed="false" hidden>Large type</button>
+        </div>
+    </nav>
+    <main class="song-sheet">
+        <header class="song-heading">
+            <p class="imprint"><span class="star" aria-hidden="true">✦</span> Troop 380 Songbook</p>
+            <h1>The Little Drummer Boy</h1>
+        </header>
+        <div class="lyrics" id="lyrics">
             <div class="verse">
                 <p>Come they told me, pa rum pum pum pum
 A new born King to see, pa rum pum pum pum
@@ -44,9 +52,19 @@ Then He smiled at me, pa rum pum pum pum
 Me and my drum</p>
             </div>
         </div>
+        <nav class="page-turns" aria-label="Browse songs">
+            <a class="page-turn previous" rel="prev" href="the-first-noel.html">
+                <span class="turn-label">Previous <span aria-hidden="true">←</span></span>
+                <span class="turn-title">The First Noel</span>
+            </a>
+            <a class="page-turn next" rel="next" href="the-twelve-days-of-christmas.html">
+                <span class="turn-label">Next <span aria-hidden="true">→</span></span>
+                <span class="turn-title">The Twelve Days of Christmas</span>
+            </a>
+        </nav>
     </main>
-
-    <footer>
+    <footer class="song-footer">
+        <a class="back-link" href="../index.html#songs"><span aria-hidden="true">←</span> Song list</a>
         <p>By Katherine K. Davis | Troop 380</p>
     </footer>
 </body>

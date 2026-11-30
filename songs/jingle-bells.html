@@ -2,18 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jingle Bells - Holiday Carols</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#103a30">
+    <title>Jingle Bells · Troop 380 Songbook</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/songbook.js" defer></script>
 </head>
-<body>
-    <header>
-        <a href="../index.html" class="back-link">← Back to Song List</a>
-        <h2>Jingle Bells</h2>
-    </header>
-
-    <main>
-        <div class="lyrics">
+<body class="reader">
+    <a class="skip-link" href="#lyrics">Skip to lyrics</a>
+    <nav class="reader-bar" aria-label="Songbook controls">
+        <div class="bar-inner">
+            <a class="back-link" href="../index.html#songs"><span aria-hidden="true">←</span> Song list</a>
+            <button class="type-toggle" type="button" aria-pressed="false" hidden>Large type</button>
+        </div>
+    </nav>
+    <main class="song-sheet">
+        <header class="song-heading">
+            <p class="imprint"><span class="star" aria-hidden="true">✦</span> Troop 380 Songbook</p>
+            <h1>Jingle Bells</h1>
+        </header>
+        <div class="lyrics" id="lyrics">
             <div class="chorus">
                 <p>Jingle bells, jingle bells,
 Jingle all the way!
@@ -47,9 +55,19 @@ Oh what fun it is to ride
 In a one-horse open sleigh!</p>
             </div>
         </div>
+        <nav class="page-turns" aria-label="Browse songs">
+            <a class="page-turn previous" rel="prev" href="ill-be-home-for-christmas.html">
+                <span class="turn-label">Previous <span aria-hidden="true">←</span></span>
+                <span class="turn-title">I'll Be Home For Christmas</span>
+            </a>
+            <a class="page-turn next" rel="next" href="jolly-old-saint-nicholas.html">
+                <span class="turn-label">Next <span aria-hidden="true">→</span></span>
+                <span class="turn-title">Jolly Old Saint Nicholas</span>
+            </a>
+        </nav>
     </main>
-
-    <footer>
+    <footer class="song-footer">
+        <a class="back-link" href="../index.html#songs"><span aria-hidden="true">←</span> Song list</a>
         <p>Traditional Carol (Public Domain) | Troop 380</p>
     </footer>
 </body>
