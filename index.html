@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#192755">
+    <title>Christmas Carols · Troop 380 Songbook</title>
+    <link rel="stylesheet" href="css/styles.css?v=postcard">
+    <script src="js/songbook.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#songs">Skip to songs</a>
+    <header class="cover" id="top">
+        <div class="cover-inner">
+            <img class="cover-art" src="assets/winter-carolers.webp?v=postcard"
+                 srcset="assets/winter-carolers-small.webp?v=postcard 576w, assets/winter-carolers.webp?v=postcard 1056w"
+                 sizes="(min-width: 760px) 560px, (min-width: 520px) 420px, 100vw"
+                 width="1056" height="704" alt="" fetchpriority="high">
+            <div class="cover-copy">
+                <p class="imprint"><span class="star" aria-hidden="true">✦</span> Troop 380 Songbook</p>
+                <h1>Christmas <em>Carols</em></h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="catalog" id="songs">
+        <div class="catalog-heading" id="new-songs">
+            <h2>Song list</h2>
+            <span id="song-count" role="status" aria-live="polite">24 songs</span>
+        </div>
+        <form class="search-tools" role="search" hidden>
+            <div class="search-box">
+                <span class="search-icon" aria-hidden="true"></span>
+                <label class="sr-only" for="song-search">Find a song by title</label>
+                <input id="song-search" type="search" placeholder="Find a song…" autocomplete="off" enterkeyhint="search" aria-controls="song-list">
+                <button type="button" class="clear-search" aria-label="Clear search" hidden>Clear</button>
+            </div>
+        </form>
+        <ul class="song-list" id="song-list" aria-label="Songs in alphabetical order">
+                <li><a href="songs/angels-we-have-heard-on-high.html">Angels We Have Heard on High</a></li>
+                <li><a href="songs/away-in-a-manger.html">Away in a Manger</a></li>
+                <li><a href="songs/deck-the-halls.html">Deck the Halls</a></li>
+                <li><a href="songs/frosty-the-snowman.html">Frosty the Snowman</a></li>
+                <li><a href="songs/god-rest-ye-merry-gentlemen.html">God Rest Ye Merry, Gentlemen</a></li>
+                <li><a href="songs/good-king-wenceslas.html">Good King Wenceslas</a></li>
+                <li><a href="songs/hark-the-herald-angels-sing.html">Hark! The Herald Angels Sing</a></li>
+                <li><a href="songs/have-yourself-a-merry-little-christmas.html">Have Yourself a Merry Little Christmas</a></li>
+                <li><a href="songs/here-comes-santa-claus.html">Here Comes Santa Claus</a></li>
+                <li><a href="songs/ill-be-home-for-christmas.html">I'll Be Home For Christmas</a></li>
+                <li><a href="songs/jingle-bells.html">Jingle Bells</a></li>
+                <li><a href="songs/jolly-old-saint-nicholas.html">Jolly Old Saint Nicholas</a></li>
+                <li><a href="songs/joy-to-the-world.html">Joy to the World</a></li>
+                <li><a href="songs/o-christmas-tree.html">O Christmas Tree</a></li>
+                <li><a href="songs/o-come-all-ye-faithful.html">O Come, All Ye Faithful</a></li>
+                <li><a href="songs/o-little-town-of-bethlehem.html">O Little Town of Bethlehem</a></li>
+                <li><a href="songs/rudolph.html">Rudolph the Red-Nosed Reindeer</a></li>
+                <li><a href="songs/silent-night.html">Silent Night</a></li>
+                <li><a href="songs/the-first-noel.html">The First Noel</a></li>
+                <li><a href="songs/the-little-drummer-boy.html">The Little Drummer Boy</a></li>
+                <li><a href="songs/the-twelve-days-of-christmas.html">The Twelve Days of Christmas</a></li>
+                <li><a href="songs/up-on-the-housetop.html">Up on the Housetop</a></li>
+                <li><a href="songs/we-wish-you-a-merry-christmas.html">We Wish You a Merry Christmas</a></li>
+                <li><a href="songs/white-christmas.html">White Christmas</a></li>
+        </ul>
+        <p class="empty-state" hidden>No songs match that title. Try another word.</p>
+    </main>
+    <footer class="catalog-footer">
+        <span>Troop 380</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+</body>
+</html>
