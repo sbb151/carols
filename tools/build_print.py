@@ -51,7 +51,7 @@ def render_blocks(blocks):
                 elif i == len(blocks) - 1:
                     label = "Last chorus"
                 else:
-                    label = "Chorus (new words)"
+                    label = "Chorus (adds a line)" if text.endswith(chorus_text) else "Chorus (new words)"
                 chorus_text = chorus_text or text
                 out.append(f'<div class="chorus"><span class="label">{label}</span>{lines_html(text)}</div>')
             else:
