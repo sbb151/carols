@@ -46,7 +46,12 @@ def render_blocks(blocks):
         kind, text = blocks[i]
         if kind == "chorus":
             if chorus_text is None or text != chorus_text:
-                label = "Chorus" if chorus_text is None else "Chorus (new words)"
+                if chorus_text is None:
+                    label = "Chorus"
+                elif i == len(blocks) - 1:
+                    label = "Last chorus"
+                else:
+                    label = "Chorus (new words)"
                 chorus_text = chorus_text or text
                 out.append(f'<div class="chorus"><span class="label">{label}</span>{lines_html(text)}</div>')
             else:
